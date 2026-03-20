@@ -1,0 +1,22 @@
+{
+  "name": "browser-pilot",
+  "version": "1.0.0",
+  "description": "Automates Chrome browser via Playwright for web navigation, form filling, screenshots, and data extraction with human-like interaction patterns",
+  "main": "scripts/browser.py",
+  "scripts": {
+    "install-deps": "bash scripts/install.sh",
+    "test": "python3 scripts/browser.py --actions '{\"actions\": [{\"type\": \"goto\", \"url\": \"https://example.com\"}]}'"
+  },
+  "keywords": [
+    "browser",
+    "automation",
+    "playwright",
+    "chrome",
+    "web-scraping",
+    "screenshots",
+    "form-filling",
+    "data-extraction"
+  ],
+  "author": "NeoSkillFactory",
+  "license": "MIT"
+}
